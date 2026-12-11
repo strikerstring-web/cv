@@ -110,10 +110,12 @@
   .tag { background: var(--navy); color: var(--white); border-radius: 999px; padding: 7px 14px; font-size: 0.86rem; font-weight: 500; }
 
   /* Certification */
-  .cert { display: flex; align-items: center; gap: 18px; border: 1px solid var(--line); border-radius: 22px; padding: 26px 28px; background: rgba(255, 255, 255, 0.04); }
+  .cert { display: flex; align-items: center; flex-wrap: wrap; gap: 18px; border: 1px solid var(--line); border-radius: 22px; padding: 26px 28px; background: rgba(255, 255, 255, 0.04); }
   .cert .seal { width: 46px; height: 46px; border-radius: 12px; background: var(--lime); color: var(--navy-deep); display: grid; place-items: center; flex: none; font-size: 1.2rem; font-weight: 700; }
+  .cert .body { flex: 1 1 170px; }
   .cert h3 { margin: 0; font-size: 1.18rem; line-height: 1.35; }
   .cert p { margin: 4px 0 0; color: var(--muted); font-size: 0.92rem; }
+  .cert .result { flex: none; border: 1px solid rgba(132, 204, 22, 0.45); color: var(--lime); border-radius: 999px; padding: 8px 16px; font-size: 0.86rem; font-weight: 700; letter-spacing: 0.02em; }
 
   /* Contact */
   .contact { background: var(--lime); color: var(--navy-deep); text-align: center; padding: 110px 0; }
@@ -239,9 +241,11 @@
       </div>
       <div class="cert">
         <div class="seal" aria-hidden="true">&#10003;</div>
-        <div>
-          <h3>Certified in Office Automation</h3>
+        <div class="body">
+          <h3>Certificate in Office Automation</h3>
+          <p>TCEDS (Technical Educational Society) &middot; ISO 9001:2015 &middot; 2024</p>
         </div>
+        <span class="result">First Class &middot; 78%</span>
       </div>
     </div>
   </section>
