@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Muhammed Nabeel | CV</title>
-<meta name="description" content="CV of Muhammed Nabeel: co-founder of GRAFZO, graphic designer and developer of the Faraid Calculator and Ibadathi.">
-<meta property="og:title" content="Muhammed Nabeel | CV">
+<title>Mohammed Nabeel | CV</title>
+<meta name="description" content="CV of Mohammed Nabeel: co-founder of GRAFZO, graphic designer and developer of the Faraid Calculator and Ibadathi.">
+<meta property="og:title" content="Mohammed Nabeel | CV">
 <meta property="og:description" content="Co-founder of GRAFZO, graphic designer and developer.">
 <meta property="og:type" content="profile">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2384cc16'/%3E%3Ctext x='32' y='46' font-family='Arial,sans-serif' font-size='40' font-weight='700' fill='%230f1115' text-anchor='middle'%3EN%3C/text%3E%3C/svg%3E">
@@ -14,7 +14,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root {
-    --page: #f7f8f5;
+    --page: #0f1115;
     --card: #ffffff;
     --panel: #f7f8f5;
     --ink: #111418;
@@ -26,13 +26,14 @@
     --lime-deep: #3f6212;
     --line: #e4e7e1;
     --line-soft: #ecefe8;
-    --shadow: 0 1px 2px rgba(16, 24, 40, 0.04), 0 10px 26px rgba(16, 24, 40, 0.06);
+    --shadow: 0 2px 4px rgba(0, 0, 0, 0.28), 0 16px 36px rgba(0, 0, 0, 0.34);
+    --on-dark: #b3bcc6;
   }
   *, *::before, *::after { box-sizing: border-box; }
   html { scroll-behavior: smooth; scroll-padding-top: 88px; }
   body {
     margin: 0;
-    background: radial-gradient(900px 460px at 50% -10%, rgba(132, 204, 22, 0.10), transparent 70%), var(--page);
+    background: radial-gradient(900px 460px at 50% -10%, rgba(132, 204, 22, 0.12), transparent 70%), var(--page);
     color: var(--ink);
     font-family: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
     line-height: 1.62;
@@ -46,19 +47,19 @@
   header.top {
     position: fixed; inset: 0 0 auto 0; z-index: 20;
     padding-top: env(safe-area-inset-top, 0px);
-    background: rgba(247, 248, 245, 0.92);
+    background: rgba(15, 17, 21, 0.92);
     backdrop-filter: blur(10px);
-    border-bottom: 1px solid var(--line);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.09);
   }
   header.top .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
-  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 700; font-size: 0.9rem; letter-spacing: 0.05em; color: var(--ink); }
-  .mark { width: 30px; height: 30px; background: var(--lime); color: var(--ink); border-radius: 8px; display: grid; place-items: center; font-family: "Anton", sans-serif; font-size: 1rem; line-height: 1; }
-  nav a { margin-left: 22px; text-decoration: none; font-size: 0.85rem; color: var(--muted); }
-  nav a:hover, nav a:focus-visible { color: var(--ink); }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 700; font-size: 0.9rem; letter-spacing: 0.05em; color: #ffffff; }
+  .mark { width: 30px; height: 30px; background: var(--lime); color: #0f1115; border-radius: 8px; display: grid; place-items: center; font-family: "Anton", sans-serif; font-size: 1rem; line-height: 1; }
+  nav a { margin-left: 22px; text-decoration: none; font-size: 0.85rem; color: var(--on-dark); }
+  nav a:hover, nav a:focus-visible { color: #ffffff; }
 
   /* Page + cards */
   .page { display: grid; gap: 18px; padding: 92px 0 34px; }
-  .card { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 34px 36px; box-shadow: var(--shadow); }
+  .card { background: var(--card); border: 1px solid rgba(255, 255, 255, 0.10); border-radius: 20px; padding: 34px 36px; box-shadow: var(--shadow); }
   .card-head { padding-bottom: 16px; border-bottom: 1px solid var(--line-soft); margin-bottom: 24px; }
   .label { display: block; font-size: 0.68rem; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 700; color: var(--lime-ink); margin-bottom: 7px; }
   .card-head h2 { margin: 0; font-size: 1.6rem; color: var(--ink); }
@@ -127,8 +128,8 @@
   .contact-list a.primary { background: var(--lime); color: var(--ink); border-color: transparent; }
   .contact-list a.primary:hover, .contact-list a.primary:focus-visible { background: #79bd12; color: var(--ink); }
 
-  footer { padding: 6px 0 0; text-align: center; color: var(--faint); font-size: 0.78rem; letter-spacing: 0.03em; }
-  footer strong { color: var(--ink); font-weight: 700; letter-spacing: 0.06em; }
+  footer { padding: 6px 0 0; text-align: center; color: var(--on-dark); font-size: 0.78rem; letter-spacing: 0.03em; }
+  footer strong { color: #ffffff; font-weight: 700; letter-spacing: 0.06em; }
 
   @media (max-width: 820px) {
     nav a:not(.keep) { display: none; }
@@ -148,7 +149,7 @@
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#top"><span class="mark">N</span><span>MUHAMMED NABEEL</span></a>
+    <a class="brand" href="#top"><span class="mark">N</span><span>MOHAMMED NABEEL</span></a>
     <nav aria-label="Sections">
       <a href="#profile">Profile</a>
       <a href="#experience">Experience</a>
@@ -163,7 +164,7 @@
 
   <section class="card hero-card">
     <span class="label">Curriculum Vitae &middot; Graphic Designer &amp; Developer</span>
-    <h1 class="display name">Muhammed Nabeel<span class="dot">.</span></h1>
+    <h1 class="display name">Mohammed Nabeel<span class="dot">.</span></h1>
     <p class="role">Co-founder of GRAFZO, a design studio. Graphic designer and self-taught developer, building brand identities, posters, print layout and web apps.</p>
     <div class="tagline">Design beyond ordinary</div>
     <div class="hero-foot">
@@ -183,7 +184,7 @@
       <span class="label">Profile</span>
       <h2 class="display">About me</h2>
     </div>
-    <p>I'm Muhammed Nabeel, a graphic designer and developer. I co-founded GRAFZO, the design studio I work under, where I make brand identities, posters, print layout and websites for clients and for my own projects.</p>
+    <p>I'm Mohammed Nabeel, a graphic designer and developer. I co-founded GRAFZO, the design studio I work under, where I make brand identities, posters, print layout and websites for clients and for my own projects.</p>
     <p>Alongside design I build things: the Faraid Calculator, an Islamic inheritance calculator, and Ibadathi, a worship companion app.</p>
     <p>I work in Malayalam, English, Tamil and Arabic, and I design for the finished piece: files that print the way they look on screen, and apps that are simple enough to use every day.</p>
   </section>
@@ -290,7 +291,7 @@
     </div>
   </section>
 
-  <footer><strong>MUHAMMED NABEEL</strong> &middot; Co-founder, GRAFZO &middot; &copy; 2026</footer>
+  <footer><strong>MOHAMMED NABEEL</strong> &middot; Co-founder, GRAFZO &middot; &copy; 2026</footer>
 
 </main>
 
