@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>GRAFZO | Design Beyond Ordinary</title>
+<meta name="description" content="GRAFZO is the design practice of Muhammed Nabeel: brand identity, posters, print layout and websites.">
+<meta property="og:title" content="GRAFZO | Design Beyond Ordinary">
+<meta property="og:description" content="Brand identity, posters, print layout and websites.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2384cc16'/%3E%3Ctext x='32' y='46' font-family='Arial,sans-serif' font-size='40' font-weight='700' fill='%2305113f' text-anchor='middle'%3EG%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #0b1c6e;
+    --navy-deep: #05113f;
+    --navy-soft: #0a1550;
+    --lime: #84cc16;
+    --white: #ffffff;
+    --mist: #dfe6ff;
+    --muted: #a9b4e6;
+    --line: rgba(255, 255, 255, 0.14);
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+  body {
+    margin: 0;
+    background: var(--navy-deep);
+    color: var(--white);
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  img { max-width: 100%; display: block; }
+  a { color: inherit; }
+  .wrap { width: min(1120px, 92%); margin: 0 auto; }
+  .display { font-family: "Anton", "Arial Narrow", sans-serif; text-transform: uppercase; letter-spacing: 0.01em; line-height: 0.95; font-weight: 400; }
+  .eyebrow { color: var(--lime); font-size: 0.78rem; letter-spacing: 0.22em; text-transform: uppercase; font-weight: 700; }
+  .lime { color: var(--lime); }
+
+  /* Header */
+  header.top {
+    position: fixed; inset: 0 0 auto 0; z-index: 20;
+    padding-top: env(safe-area-inset-top, 0px);
+    background: rgba(5, 17, 63, 0.85);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+  header.top .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 700; letter-spacing: 0.04em; }
+  .mark { width: 36px; height: 36px; background: var(--lime); color: var(--navy-deep); border-radius: 8px; display: grid; place-items: center; font-family: "Anton", sans-serif; font-size: 1.15rem; line-height: 1; }
+  nav a { margin-left: 24px; text-decoration: none; font-size: 0.92rem; color: var(--mist); opacity: 0.85; }
+  nav a:hover, nav a:focus-visible { color: var(--lime); opacity: 1; }
+
+  /* Hero */
+  .hero { position: relative; min-height: 100vh; display: flex; align-items: center; padding: 116px 0 74px; overflow: hidden; background: radial-gradient(circle at 82% 18%, rgba(132, 204, 22, 0.16), transparent 46%), linear-gradient(160deg, var(--navy) 0%, var(--navy-deep) 100%); }
+  .hero::after { content: ""; position: absolute; right: -70px; bottom: -70px; width: 280px; height: 280px; background: var(--lime); opacity: 0.12; transform: rotate(25deg); border-radius: 44px; }
+  .hero-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 44px; align-items: center; position: relative; z-index: 1; }
+  .hero h1 { font-size: clamp(3.5rem, 12vw, 8.4rem); margin: 14px 0 8px; }
+  .hero h1 .lime { display: block; }
+  .hero .role { font-size: clamp(1rem, 2.3vw, 1.22rem); color: var(--mist); max-width: 46ch; margin: 20px 0 30px; }
+  .btns { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn { display: inline-block; padding: 14px 26px; border-radius: 999px; text-decoration: none; font-weight: 700; font-size: 0.95rem; transition: transform .2s, background .2s, color .2s; }
+  .btn-lime { background: var(--lime); color: var(--navy-deep); }
+  .btn-ghost { border: 1.5px solid var(--white); color: var(--white); }
+  .btn:hover { transform: translateY(-2px); }
+  .btn:focus-visible { outline: 3px solid var(--lime); outline-offset: 3px; }
+
+  .hero-card { background: rgba(255, 255, 255, 0.06); border: 1px solid var(--line); border-radius: 24px; padding: 30px; backdrop-filter: blur(6px); }
+  .hero-card .glyph { width: 62px; height: 62px; border-radius: 16px; background: var(--lime); color: var(--navy-deep); display: grid; place-items: center; font-family: "Anton", sans-serif; font-size: 2.1rem; line-height: 1; margin-bottom: 18px; }
+  .hero-card .big { font-family: "Anton", sans-serif; font-size: 2.6rem; color: var(--lime); line-height: 1; letter-spacing: 0.02em; }
+  .hero-card p { margin: 8px 0 0; color: var(--mist); font-size: 0.98rem; }
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 24px; }
+  .stats div { border-top: 1px solid var(--line); padding-top: 12px; }
+  .stats strong { display: block; font-family: "Anton", sans-serif; font-size: 1.7rem; font-weight: 400; color: var(--white); line-height: 1.2; }
+  .stats span { font-size: 0.72rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.08em; }
+
+  section { padding: 100px 0; }
+  .head { margin-bottom: 46px; }
+  .head h2 { font-size: clamp(2.5rem, 5.6vw, 4.4rem); margin: 10px 0 0; }
+
+  /* About */
+  .about-grid { display: grid; grid-template-columns: 1fr 1.2fr; gap: 56px; align-items: start; }
+  .about p { color: var(--mist); font-size: 1.04rem; margin: 0 0 18px; }
+  .lang { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+  .chip { border: 1px solid var(--line); border-radius: 999px; padding: 8px 16px; font-size: 0.88rem; color: var(--mist); }
+
+  /* Services */
+  .skills { background: var(--white); color: var(--navy-deep); }
+  .skills .eyebrow { color: var(--navy); }
+  .skill-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+  .skill { background: #eef2ff; border-radius: 20px; padding: 26px 24px 28px; position: relative; overflow: hidden; }
+  .skill .n { font-family: "Anton", sans-serif; font-size: 2.4rem; color: var(--navy); line-height: 1; }
+  .skill h3 { margin: 14px 0 6px; font-size: 1.1rem; line-height: 1.3; }
+  .skill p { margin: 0; color: #3b4799; font-size: 0.93rem; }
+  .skill::after { content: ""; position: absolute; width: 58px; height: 58px; right: -18px; top: -18px; background: var(--lime); border-radius: 50%; }
+  .tools { margin-top: 40px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+  .tools .label { font-weight: 700; margin-right: 8px; color: var(--navy); }
+  .tool { background: var(--navy); color: var(--white); border-radius: 10px; padding: 9px 16px; font-weight: 500; font-size: 0.9rem; }
+
+  /* Work */
+  .work-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .work { border-radius: 22px; overflow: hidden; border: 1px solid var(--line); background: rgba(255, 255, 255, 0.04); display: flex; flex-direction: column; }
+  .work { min-width: 0; }
+  .shot { position: relative; aspect-ratio: 4 / 5; background: var(--navy-soft); overflow: hidden; }
+  .shot img { position: absolute; inset: 14px; width: calc(100% - 28px); height: calc(100% - 28px); object-fit: contain; border-radius: 8px; }
+  .work .body { padding: 20px 22px 24px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+  .work .tag { font-size: 0.72rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--lime); font-weight: 700; }
+  .work h3 { font-family: "Anton", sans-serif; font-weight: 400; font-size: 1.7rem; text-transform: uppercase; margin: 2px 0 0; line-height: 1.05; }
+  .work p { color: var(--muted); margin: 0; font-size: 0.94rem; }
+  .badge { display: inline-block; margin-top: 10px; font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; font-weight: 700; color: var(--navy-deep); background: var(--lime); border-radius: 999px; padding: 5px 11px; align-self: flex-start; }
+  .work-note { margin-top: 26px; color: var(--muted); font-size: 0.92rem; }
+  .work-note a { color: var(--lime); text-decoration: none; border-bottom: 1px solid rgba(132, 204, 22, 0.4); }
+
+  /* Contact */
+  .contact { background: var(--lime); color: var(--navy-deep); text-align: center; padding: 110px 0; }
+  .contact .display { font-size: clamp(3rem, 8.5vw, 6.2rem); margin: 12px 0 0; }
+  .contact .eyebrow { color: var(--navy); }
+  .contact p { font-size: 1.04rem; max-width: 46ch; margin: 18px auto 34px; color: var(--navy); }
+  .contact-list { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; }
+  .contact-list a { background: var(--navy-deep); color: var(--white); text-decoration: none; padding: 14px 22px; border-radius: 14px; font-weight: 700; font-size: 0.94rem; }
+  .contact-list a:hover { background: var(--navy); }
+  .contact-list a:focus-visible { outline: 3px solid var(--navy-deep); outline-offset: 3px; }
+  footer { padding: 28px 0; text-align: center; color: var(--muted); font-size: 0.85rem; background: var(--navy-deep); }
+  footer strong { color: var(--white); font-weight: 700; letter-spacing: 0.04em; }
+
+  @media (max-width: 980px) {
+    .skill-grid { grid-template-columns: 1fr 1fr; }
+    .work-grid { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 860px) {
+    nav a:not(.keep) { display: none; }
+    .hero-grid, .about-grid { grid-template-columns: 1fr; }
+    .hero { min-height: auto; }
+    .hero::after { display: none; }
+  }
+  @media (max-width: 560px) {
+    .skill-grid, .work-grid { grid-template-columns: 1fr; }
+    section { padding: 72px 0; }
+    .contact { padding: 80px 0; }
+    .stats { grid-template-columns: 1fr 1fr 1fr; }
+    .hero-card { padding: 24px; }
+  }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn { transition: none; } }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="mark">G</span><span>GRAFZO</span></a>
+    <nav aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#work">Work</a>
+      <a class="keep" href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Graphic Designer &middot; GRAFZO</div>
+        <h1 class="display">Muhammed<span class="lime">Nabeel.</span></h1>
+        <p class="role">I design brand identities, posters and print layout for people who want their work to look like nobody else's. Everything here is made under GRAFZO.</p>
+        <div class="btns">
+          <a class="btn btn-lime" href="#work">View my work</a>
+          <a class="btn btn-ghost" href="#contact">Let's talk</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="glyph" aria-hidden="true">G</div>
+        <div class="big">DESIGN BEYOND ORDINARY</div>
+        <p>An independent design practice built on brand identity, posters and print.</p>
+        <div class="stats">
+          <div><strong>04</strong><span>Services</span></div>
+          <div><strong>04</strong><span>Languages</span></div>
+          <div><strong>04</strong><span>Tools</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap about-grid">
+      <div class="head" style="margin:0">
+        <div class="eyebrow">About me</div>
+        <h2 class="display">Beyond<br><span class="lime">ordinary</span></h2>
+      </div>
+      <div class="about">
+        <p>I'm Muhammed Nabeel, the graphic designer behind GRAFZO. I build brand identities, posters and print layout, and I care about the parts that make a design hold up: type that carries the message, colour that means something, and files that print the way they looked on screen.</p>
+        <p>Most of my work starts with a brief and a blank page. Some of it has been for real clients, like a NASHCO campaign and college events and programmes; some of it is self-set concept work, labelled as concept. Either way I design for the finished piece, not for the mockup.</p>
+        <p>I work in Photoshop, Illustrator and InDesign, and I build simple, fast websites for studios and small businesses too.</p>
+        <div class="lang" aria-label="Languages">
+          <span class="chip">Malayalam</span>
+          <span class="chip">English</span>
+          <span class="chip">Tamil</span>
+          <span class="chip">Arabic</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="skills">
+    <div class="wrap">
+      <div class="head">
+        <div class="eyebrow">What I do</div>
+        <h2 class="display">Services</h2>
+      </div>
+      <div class="skill-grid">
+        <div class="skill"><div class="n">01</div><h3>Logo &amp; Brand Identity</h3><p>Wordmarks, logo systems and identity boards: colour, type and the rules that keep it consistent.</p></div>
+        <div class="skill"><div class="n">02</div><h3>Posters &amp; Social Media</h3><p>Event, product and campaign posters, built to read at a glance on a phone and hold up in print.</p></div>
+        <div class="skill"><div class="n">03</div><h3>Magazine &amp; Layout</h3><p>Editorial and print layout in InDesign: supplements, programmes and page systems.</p></div>
+        <div class="skill"><div class="n">04</div><h3>Portfolio &amp; Business Websites</h3><p>Simple, fast sites for studios and small businesses, designed and handed over ready to run.</p></div>
+      </div>
+      <div class="tools">
+        <span class="label">Tools</span>
+        <span class="tool">Photoshop</span>
+        <span class="tool">Illustrator</span>
+        <span class="tool">InDesign</span>
+        <span class="tool">Canva</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="wrap">
+      <div class="head">
+        <div class="eyebrow">Selected work</div>
+        <h2 class="display">Portfolio</h2>
+      </div>
+      <div class="work-grid">
+        <article class="work">
+          <div class="shot"><img src="https://res.cloudinary.com/swrh90qt/image/upload/f_auto,q_auto,w_800/v1796395474/grafzo/xb8hvck2j3fju60hrmp4.jpg" alt="LINK food delivery brand identity board: wordmark, colour palette, type, packaging and uniform" width="800" height="1000" loading="lazy"></div>
+          <div class="body">
+            <div class="tag">Brand identity</div>
+            <h3>LINK</h3>
+            <p>Food delivery brand identity: wordmark, colour system, packaging and social templates.</p>
+            <span class="badge">Concept project</span>
+          </div>
+        </article>
+        <article class="work">
+          <div class="shot"><img src="https://res.cloudinary.com/swrh90qt/image/upload/f_auto,q_auto,w_800/v1796395618/grafzo/ep1b7la1twowh4s1ssgi.jpg" alt="STRYDE performance footwear ad: a grey trainer with the headline Move Without Limits" width="800" height="1000" loading="lazy"></div>
+          <div class="body">
+            <div class="tag">Commercial ad</div>
+            <h3>STRYDE</h3>
+            <p>Performance footwear ad built around one line of type and one product.</p>
+          </div>
+        </article>
+        <article class="work">
+          <div class="shot"><img src="https://res.cloudinary.com/swrh90qt/image/upload/f_auto,q_auto,w_800/v1796541108/grafzo/dll0gonrmjdaefp0h921.jpg" alt="Fleur perfume poster: a glass bottle on a pale set with cherry blossom" width="800" height="1000" loading="lazy"></div>
+          <div class="body">
+            <div class="tag">Commercial ad</div>
+            <h3>Fleur</h3>
+            <p>Perfume poster: product hero, soft florals and quiet typography.</p>
+          </div>
+        </article>
+        <article class="work">
+          <div class="shot"><img src="https://res.cloudinary.com/swrh90qt/image/upload/f_auto,q_auto,w_800/v1796395900/grafzo/esqgjciignzxw3lmfifn.jpg" alt="Suaal Box retail poster in green, with a phone showing a QR code and Malayalam copy" width="800" height="1000" loading="lazy"></div>
+          <div class="body">
+            <div class="tag">Retail poster</div>
+            <h3>Suaal Box</h3>
+            <p>Retail poster built around a QR code, with Malayalam and English copy.</p>
+          </div>
+        </article>
+        <article class="work">
+          <div class="shot"><img src="https://res.cloudinary.com/swrh90qt/image/upload/f_auto,q_auto,w_800/v1796395866/grafzo/mdh3bb00lzt3jwualpkx.jpg" alt="GRAFZO studio promo poster: a lion in a blazer at a laptop with the headline Dream It Design It" width="800" height="1000" loading="lazy"></div>
+          <div class="body">
+            <div class="tag">Studio promo</div>
+            <h3>GRAFZO</h3>
+            <p>Self-promo poster for the studio: "Dream it, design it."</p>
+          </div>
+        </article>
+        <article class="work">
+          <div class="shot"><img src="https://res.cloudinary.com/swrh90qt/image/upload/f_auto,q_auto,w_800/v1796544603/grafzo/vvkud1wk2tm9fxvttpck.jpg" alt="NASHCO Children's Day poster in teal, with a paper plane and the NASHCO logo" width="800" height="1000" loading="lazy"></div>
+          <div class="body">
+            <div class="tag">Client work</div>
+            <h3>NASHCO</h3>
+            <p>Children's Day campaign poster for NASHCO.</p>
+          </div>
+        </article>
+      </div>
+      <p class="work-note">More posters on <a href="https://www.instagram.com/grafzo.ads" target="_blank" rel="noopener">Instagram</a> and <a href="https://www.behance.net/strikerstring" target="_blank" rel="noopener">Behance</a>.</p>
+    </div>
+  </section>
+</main>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <div class="eyebrow">Let's work together</div>
+    <h2 class="display">Let's talk</h2>
+    <p>Have a logo, poster, identity or layout in mind? Tell me what you need and I'll come back with a plan.</p>
+    <div class="contact-list">
+      <a href="https://wa.me/919047188553?text=Hi%20Nabeel%2C%20I%20saw%20your%20portfolio%20and%20I%27d%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener">WhatsApp</a>
+      <a href="mailto:strikerstring@gmail.com">Email me</a>
+      <a href="https://www.instagram.com/grafzo.ads" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.behance.net/strikerstring" target="_blank" rel="noopener">Behance</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap"><strong>GRAFZO</strong> &middot; Design Beyond Ordinary &middot; &copy; 2026 Muhammed Nabeel</div>
+</footer>
+
+</body>
+</html>
