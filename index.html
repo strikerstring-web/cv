@@ -109,13 +109,6 @@
   .tags { display: flex; flex-wrap: wrap; gap: 8px; }
   .tag { background: var(--navy); color: var(--white); border-radius: 999px; padding: 7px 14px; font-size: 0.86rem; font-weight: 500; }
 
-  /* Education */
-  .edu { display: grid; grid-template-columns: 1.2fr 1fr; gap: 40px; align-items: start; }
-  .edu-card { border: 1px solid var(--line); border-radius: 22px; padding: 28px; background: rgba(255, 255, 255, 0.04); }
-  .edu-card h3 { margin: 8px 0 4px; font-size: 1.25rem; }
-  .edu-card p { margin: 0; color: var(--muted); }
-  .edu-note { color: var(--muted); font-size: 0.98rem; }
-
   /* Contact */
   .contact { background: var(--lime); color: var(--navy-deep); text-align: center; padding: 110px 0; }
   .contact .display { font-size: clamp(3rem, 8.5vw, 6.2rem); margin: 12px 0 0; }
@@ -130,7 +123,6 @@
 
   @media (max-width: 980px) {
     .skill-grid { grid-template-columns: 1fr 1fr; }
-    .edu { grid-template-columns: 1fr; gap: 24px; }
   }
   @media (max-width: 860px) {
     nav a:not(.keep) { display: none; }
@@ -156,7 +148,6 @@
       <a href="#profile">Profile</a>
       <a href="#experience">Experience</a>
       <a href="#skills">Skills</a>
-      <a href="#education">Education</a>
       <a class="keep" href="#contact">Contact</a>
     </nav>
   </div>
@@ -181,7 +172,6 @@
         <div class="facts">
           <div><span>Currently</span><strong>Co-founder, GRAFZO</strong></div>
           <div><span>Building</span><strong>Faraid Calculator &middot; Ibadathi</strong></div>
-          <div><span>Studying</span><strong>BA English, Calicut University</strong></div>
         </div>
       </div>
     </div>
@@ -228,7 +218,7 @@
           <div class="when">Client work</div>
           <h3>Graphic designer</h3>
           <p class="org">Client and campus work</p>
-          <p>Posters, campaign ads and print pieces for clients and college events, including a NASHCO campaign, event posters and a Malayalam newspaper supplement layout.</p>
+          <p>Posters, campaign ads and print pieces for clients and college events, including a sponsored brand campaign, event posters and a Malayalam newspaper supplement layout.</p>
         </div>
       </div>
     </div>
@@ -260,22 +250,6 @@
     </div>
   </section>
 
-  <section id="education">
-    <div class="wrap">
-      <div class="head">
-        <div class="eyebrow">Where I study</div>
-        <h2 class="display">Education</h2>
-      </div>
-      <div class="edu">
-        <div class="edu-card">
-          <div class="eyebrow">Ongoing</div>
-          <h3>BA English (FYUGP)</h3>
-          <p>CM College, Wayanad &middot; Calicut University</p>
-        </div>
-        <p class="edu-note">First-year undergraduate in the Four Year Undergraduate Programme. I design and build alongside my coursework.</p>
-      </div>
-    </div>
-  </section>
 </main>
 
 <section id="contact" class="contact">
