@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Muhammed Nabeel | CV</title>
+<meta name="description" content="CV of Muhammed Nabeel: co-founder of GRAFZO, graphic designer and developer of the Faraid Calculator and Ibadathi.">
+<meta property="og:title" content="Muhammed Nabeel | CV">
+<meta property="og:description" content="Co-founder of GRAFZO, graphic designer and developer.">
+<meta property="og:type" content="profile">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23c8a96a'/%3E%3Ctext x='32' y='46' font-family='Arial,sans-serif' font-size='40' font-weight='700' fill='%230f1115' text-anchor='middle'%3EN%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #191d24;
+    --navy-deep: #0f1115;
+    --navy-soft: #171a20;
+    --lime: #c8a96a;
+    --white: #f5f2ec;
+    --mist: #cfc9bc;
+    --muted: #a39d92;
+    --line: rgba(245, 242, 236, 0.14);
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+  body {
+    margin: 0;
+    background: var(--navy-deep);
+    color: var(--white);
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  img { max-width: 100%; display: block; }
+  a { color: inherit; }
+  .wrap { width: min(1120px, 92%); margin: 0 auto; }
+  .display { font-family: "Anton", "Arial Narrow", sans-serif; text-transform: uppercase; letter-spacing: 0.01em; line-height: 0.95; font-weight: 400; }
+  .eyebrow { color: var(--lime); font-size: 0.78rem; letter-spacing: 0.22em; text-transform: uppercase; font-weight: 700; }
+  .lime { color: var(--lime); }
+
+  /* Header */
+  header.top {
+    position: fixed; inset: 0 0 auto 0; z-index: 20;
+    padding-top: env(safe-area-inset-top, 0px);
+    background: rgba(15, 17, 21, 0.85);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+  header.top .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 700; letter-spacing: 0.04em; }
+  .mark { width: 36px; height: 36px; background: var(--lime); color: var(--navy-deep); border-radius: 8px; display: grid; place-items: center; font-family: "Anton", sans-serif; font-size: 1.15rem; line-height: 1; }
+  nav a { margin-left: 24px; text-decoration: none; font-size: 0.92rem; color: var(--mist); opacity: 0.85; }
+  nav a:hover, nav a:focus-visible { color: var(--lime); opacity: 1; }
+
+  /* Hero */
+  .hero { position: relative; min-height: 100vh; display: flex; align-items: center; padding: 116px 0 74px; overflow: hidden; background: radial-gradient(circle at 82% 18%, rgba(200, 169, 106, 0.13), transparent 46%), linear-gradient(160deg, var(--navy) 0%, var(--navy-deep) 100%); }
+  .hero::after { content: ""; position: absolute; right: -70px; bottom: -70px; width: 280px; height: 280px; background: var(--lime); opacity: 0.06; transform: rotate(25deg); border-radius: 44px; }
+  .hero-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 44px; align-items: center; position: relative; z-index: 1; }
+  .hero h1 { font-size: clamp(3.5rem, 12vw, 8.4rem); margin: 14px 0 8px; }
+  .hero h1 .lime { display: block; }
+  .hero .role { font-size: clamp(1rem, 2.3vw, 1.22rem); color: var(--mist); max-width: 46ch; margin: 20px 0 30px; }
+  .btns { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn { display: inline-block; padding: 14px 26px; border-radius: 999px; text-decoration: none; font-weight: 700; font-size: 0.95rem; transition: transform .2s, background .2s, color .2s; }
+  .btn-lime { background: var(--lime); color: var(--navy-deep); }
+  .btn-ghost { border: 1.5px solid var(--white); color: var(--white); }
+  .btn:hover { transform: translateY(-2px); }
+  .btn:focus-visible { outline: 3px solid var(--lime); outline-offset: 3px; }
+
+  .hero-card { background: rgba(245, 242, 236, 0.05); border: 1px solid var(--line); border-radius: 24px; padding: 30px; backdrop-filter: blur(6px); }
+  .hero-card .glyph { width: 62px; height: 62px; border-radius: 16px; background: var(--lime); color: var(--navy-deep); display: grid; place-items: center; font-family: "Anton", sans-serif; font-size: 2.1rem; line-height: 1; margin-bottom: 18px; }
+  .hero-card .big { font-family: "Anton", sans-serif; font-size: 1.9rem; color: var(--lime); line-height: 1.05; letter-spacing: 0.02em; }
+  .hero-card p { margin: 8px 0 0; color: var(--mist); font-size: 0.98rem; }
+  .facts { display: grid; gap: 14px; margin-top: 24px; }
+  .facts div { border-top: 1px solid var(--line); padding-top: 12px; }
+  .facts span { display: block; font-size: 0.7rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.1em; }
+  .facts strong { display: block; font-weight: 700; font-size: 0.98rem; color: var(--white); }
+
+  section { padding: 100px 0; }
+  .head { margin-bottom: 46px; }
+  .head h2 { font-size: clamp(2.5rem, 5.6vw, 4.4rem); margin: 10px 0 0; }
+
+  /* Profile */
+  .about-grid { display: grid; grid-template-columns: 1fr 1.2fr; gap: 56px; align-items: start; }
+  .about p { color: var(--mist); font-size: 1.04rem; margin: 0 0 18px; }
+
+  /* Experience */
+  .timeline { position: relative; padding-left: 26px; border-left: 1px solid var(--line); display: grid; gap: 34px; }
+  .item { position: relative; }
+  .item::before { content: ""; position: absolute; left: -33px; top: 7px; width: 13px; height: 13px; border-radius: 50%; background: var(--lime); box-shadow: 0 0 0 5px var(--navy-deep); }
+  .item .when { color: var(--lime); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; }
+  .item h3 { margin: 6px 0 2px; font-size: 1.3rem; line-height: 1.3; }
+  .item .org { color: var(--mist); font-size: 0.95rem; font-weight: 500; margin: 0 0 8px; }
+  .item p { margin: 0; color: var(--muted); font-size: 0.98rem; max-width: 68ch; }
+  .item ul { margin: 10px 0 0; padding-left: 18px; color: var(--muted); font-size: 0.96rem; }
+  .item li { margin-bottom: 4px; }
+
+  /* Skills */
+  .skills { background: var(--white); color: var(--navy-deep); }
+  .skills .eyebrow { color: var(--navy); }
+  .skill-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .skill { background: #eae5db; border-radius: 20px; padding: 26px 24px 28px; position: relative; overflow: hidden; }
+  .skill .n { font-family: "Anton", sans-serif; font-size: 2.2rem; color: var(--navy); line-height: 1; }
+  .skill h3 { margin: 12px 0 10px; font-size: 1.08rem; line-height: 1.3; }
+  .skill::after { content: ""; position: absolute; width: 58px; height: 58px; right: -18px; top: -18px; background: var(--lime); border-radius: 50%; }
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+  .tag { background: var(--navy); color: var(--white); border-radius: 999px; padding: 7px 14px; font-size: 0.86rem; font-weight: 500; }
+
+  /* Education */
+  .edu { display: grid; grid-template-columns: 1.2fr 1fr; gap: 40px; align-items: start; }
+  .edu-card { border: 1px solid var(--line); border-radius: 22px; padding: 28px; background: rgba(245, 242, 236, 0.04); }
+  .edu-card h3 { margin: 8px 0 4px; font-size: 1.25rem; }
+  .edu-card p { margin: 0; color: var(--muted); }
+  .edu-note { color: var(--muted); font-size: 0.98rem; }
+
+  /* Contact */
+  .contact { background: var(--lime); color: var(--navy-deep); text-align: center; padding: 110px 0; }
+  .contact .display { font-size: clamp(3rem, 8.5vw, 6.2rem); margin: 12px 0 0; }
+  .contact .eyebrow { color: var(--navy); }
+  .contact p { font-size: 1.04rem; max-width: 46ch; margin: 18px auto 34px; color: var(--navy); }
+  .contact-list { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; }
+  .contact-list a { background: var(--navy-deep); color: var(--white); text-decoration: none; padding: 14px 22px; border-radius: 14px; font-weight: 700; font-size: 0.94rem; }
+  .contact-list a:hover { background: var(--navy); }
+  .contact-list a:focus-visible { outline: 3px solid var(--navy-deep); outline-offset: 3px; }
+  footer { padding: 28px 0; text-align: center; color: var(--muted); font-size: 0.85rem; background: var(--navy-deep); }
+  footer strong { color: var(--white); font-weight: 700; letter-spacing: 0.04em; }
+
+  @media (max-width: 980px) {
+    .skill-grid { grid-template-columns: 1fr 1fr; }
+    .edu { grid-template-columns: 1fr; gap: 24px; }
+  }
+  @media (max-width: 860px) {
+    nav a:not(.keep) { display: none; }
+    .hero-grid, .about-grid { grid-template-columns: 1fr; }
+    .hero { min-height: auto; }
+    .hero::after { display: none; }
+  }
+  @media (max-width: 560px) {
+    .skill-grid { grid-template-columns: 1fr; }
+    section { padding: 72px 0; }
+    .contact { padding: 80px 0; }
+    .hero-card { padding: 24px; }
+  }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn { transition: none; } }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="mark">N</span><span>MUHAMMED NABEEL</span></a>
+    <nav aria-label="Sections">
+      <a href="#profile">Profile</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a class="keep" href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Curriculum Vitae &middot; Graphic Designer &amp; Developer</div>
+        <h1 class="display">Muhammed<span class="lime">Nabeel.</span></h1>
+        <p class="role">Co-founder of GRAFZO, a design studio. Graphic designer and self-taught developer, building brand identities, posters, print layout and web apps.</p>
+        <div class="btns">
+          <a class="btn btn-lime" href="#experience">See my experience</a>
+          <a class="btn btn-ghost" href="#contact">Get in touch</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="glyph" aria-hidden="true">N</div>
+        <div class="big">DESIGN BEYOND ORDINARY</div>
+        <p>The tagline GRAFZO works under.</p>
+        <div class="facts">
+          <div><span>Currently</span><strong>Co-founder, GRAFZO</strong></div>
+          <div><span>Building</span><strong>Faraid Calculator &middot; Ibadathi</strong></div>
+          <div><span>Studying</span><strong>BA English, Calicut University</strong></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="profile">
+    <div class="wrap about-grid">
+      <div class="head" style="margin:0">
+        <div class="eyebrow">Profile</div>
+        <h2 class="display">About<br><span class="lime">me</span></h2>
+      </div>
+      <div class="about">
+        <p>I'm Muhammed Nabeel, a graphic designer and developer. I co-founded GRAFZO, the design studio I work under, where I make brand identities, posters, print layout and websites for clients and for my own projects.</p>
+        <p>Alongside design I build things: the Faraid Calculator, an Islamic inheritance calculator, and Ibadathi, a worship companion app. I also run LearnSphere, a Malayalam YouTube channel with classes for degree students, and I serve as convener of Imdad, my college's class union.</p>
+        <p>I work in Malayalam, English, Tamil and Arabic, and I design for the finished piece: files that print the way they look on screen, and apps that are simple enough to use every day.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap">
+      <div class="head">
+        <div class="eyebrow">What I've done</div>
+        <h2 class="display">Experience</h2>
+      </div>
+      <div class="timeline">
+        <div class="item">
+          <div class="when">Present</div>
+          <h3>Co-founder</h3>
+          <p class="org">GRAFZO &middot; Design studio</p>
+          <p>Co-founded and run the studio's design work: brand identity, logos, posters and social media design, magazine and print layout, and portfolio and business websites, from first brief to print-ready files.</p>
+        </div>
+        <div class="item">
+          <div class="when">Products</div>
+          <h3>Developer</h3>
+          <p class="org">Faraid Calculator &amp; Ibadathi</p>
+          <p>Built and published two web apps of my own.</p>
+          <ul>
+            <li><strong>Faraid Calculator</strong> &mdash; an Islamic inheritance calculator that works out shares from a family's details, with a Malayalam version.</li>
+            <li><strong>Ibadathi</strong> &mdash; a worship companion app that keeps daily worship on track.</li>
+          </ul>
+        </div>
+        <div class="item">
+          <div class="when">Leadership</div>
+          <h3>Convener</h3>
+          <p class="org">Imdad &middot; class union under SIASA</p>
+          <p>Lead the union's design work and student programmes: produce its books and supplements, and plan and run its events.</p>
+        </div>
+        <div class="item">
+          <div class="when">Client work</div>
+          <h3>Graphic designer</h3>
+          <p class="org">Client and campus work</p>
+          <p>Posters, campaign ads and print pieces for clients and college events, including a NASHCO campaign, event posters and a Malayalam newspaper supplement layout.</p>
+        </div>
+        <div class="item">
+          <div class="when">Content</div>
+          <h3>Creator</h3>
+          <p class="org">LearnSphere &middot; YouTube</p>
+          <p>Run a Malayalam YouTube channel with classes for degree students.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="skills">
+    <div class="wrap">
+      <div class="head">
+        <div class="eyebrow">What I work with</div>
+        <h2 class="display">Skills</h2>
+      </div>
+      <div class="skill-grid">
+        <div class="skill">
+          <div class="n">01</div>
+          <h3>Design</h3>
+          <div class="tags"><span class="tag">Photoshop</span><span class="tag">Illustrator</span><span class="tag">InDesign</span><span class="tag">Canva</span></div>
+        </div>
+        <div class="skill">
+          <div class="n">02</div>
+          <h3>Development</h3>
+          <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">GitHub</span><span class="tag">Vercel</span><span class="tag">Firebase</span></div>
+        </div>
+        <div class="skill">
+          <div class="n">03</div>
+          <h3>Languages</h3>
+          <div class="tags"><span class="tag">Malayalam</span><span class="tag">English</span><span class="tag">Tamil</span><span class="tag">Arabic</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="wrap">
+      <div class="head">
+        <div class="eyebrow">Where I study</div>
+        <h2 class="display">Education</h2>
+      </div>
+      <div class="edu">
+        <div class="edu-card">
+          <div class="eyebrow">Ongoing</div>
+          <h3>BA English (FYUGP)</h3>
+          <p>CM College, Wayanad &middot; Calicut University</p>
+        </div>
+        <p class="edu-note">First-year undergraduate in the Four Year Undergraduate Programme. I design and build alongside my coursework.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <div class="eyebrow">Let's work together</div>
+    <h2 class="display">Contact</h2>
+    <p>Open to design work, collaborations and development projects. The quickest way to reach me is WhatsApp or email.</p>
+    <div class="contact-list">
+      <a href="https://wa.me/919047188553?text=Hi%20Nabeel%2C%20I%20saw%20your%20CV%20and%20I%27d%20like%20to%20talk." target="_blank" rel="noopener">WhatsApp</a>
+      <a href="mailto:strikerstring@gmail.com">Email me</a>
+      <a href="https://www.instagram.com/grafzo.ads" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://github.com/strikerstring-web" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://grafzo-portfolio.onrender.com" target="_blank" rel="noopener">Portfolio</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap"><strong>MUHAMMED NABEEL</strong> &middot; Co-founder, GRAFZO &middot; &copy; 2026</div>
+</footer>
+
+</body>
+</html>
